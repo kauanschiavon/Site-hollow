@@ -1,0 +1,180 @@
+* {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    background-color: #1f3140;
+    padding: 15px;
+    width: 100%;
+
+    .logo-header {
+        width: 150px;
+        /* Ajuste o tamanho desejado */
+        height: auto;
+        /* Mantém a proporção da imagem */
+    }
+
+    nav {
+        float: right;
+
+        ul {
+            list-style: none;
+
+            li {
+                display: inline-block;
+                font-family: Arial, Helvetica, sans-serif;
+                text-transform: uppercase;
+                margin: 25px;
+
+                a {
+                    color: #fff;
+                    text-decoration: none;
+                    transition: 0.5s all;
+                }
+
+                a:hover {
+                    color: black;
+
+                }
+
+                .btn {
+                    background-color: #071b2b;
+                    padding: 10px 20px;
+                    border-radius: 5px;
+                }
+
+                .btn:hover {
+                    color: black;
+                    background-color: wheat;
+                }
+            }
+        }
+    }
+}
+
+body {
+    background-image: url(imagens/1080252.jpg);
+    color: #fff;
+    background-size: cover;
+    /* Faz a imagem cobrir toda a tela */
+    background-position: center;
+    /* Centraliza a imagem */
+    background-repeat: no-repeat;
+    /* Impede a repetição da imagem */
+    background-attachment: fixed;
+    /* Mantém a imagem fixa ao rolar a página */
+    color: #fff;
+    margin: 10;
+    padding: 0;
+    width: 100%;
+    height: 100vh;
+    /* Garante que o body ocupe toda a tela */
+
+
+}
+
+main {
+    width: 1000px;
+    margin: auto;
+
+    #sobre,
+    #sobre2 {
+        width: 1000px;
+        /* Mantém alinhado com o `main` */
+        margin: auto;
+        padding: 50px 0;
+    }
+
+    #apresentacao {
+
+        h1 {
+            text-align: center;
+            background-color: #fff;
+            color: black;
+            padding: 10px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            margin-top: 120px;
+        }
+        p {
+            margin-bottom: 70px;
+            background: rgba(0, 0, 0, 0.6); /* Fundo escuro transparente */
+            border-radius: 10PX;
+            padding: 20px;
+
+        }
+        
+    }
+
+
+    #banner {
+        margin-top: 100px;
+        width: 100%;
+        height: 400px;
+        /* Ajuste a altura conforme necessário */
+
+        .banner-container img {
+            width: 100%;
+            /* Mantém o banner ocupando toda a largura */
+            height: 100%;
+            text-align: center;
+            margin-bottom: 100px;
+        }
+
+    }
+
+    .conteudo {
+        display: flex;
+        /* Usa Flexbox para dividir as colunas */
+        align-items: center;
+        /* Centraliza verticalmente */
+        justify-content: space-between;
+    }
+
+    .texto {
+        width: 50%;
+        padding: 20px;
+    }
+
+    .imagem {
+        width: 50%;
+        padding-bottom: 100px;
+    }
+
+    .imagem img {
+        width: 100%;
+        /* Mantém a largura responsiva */
+        max-width: 550px;
+        /* Define um limite para não ficarem gigantes */
+        height: auto;
+        /* Mantém a proporção da imagem */
+        border-radius: 10px;
+        /* Apenas para estética */
+    }
+
+    h2 {
+        margin-bottom: 20px;
+        background-color: #fff;
+        color: black;
+        text-transform: uppercase;
+        text-align: center;
+        border-radius: 10px;
+        font-size: large;
+        padding: 10px;
+    }
+}
+
+footer {
+    background-color: #1f3140;
+    padding: 50px;
+    box-shadow: #1f3140 0 0 6px;
+
+    p {
+        text-align: center;
+    }
+}
+
+html {
+    scroll-behavior: smooth;
+}
